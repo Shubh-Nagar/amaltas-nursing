@@ -23,17 +23,21 @@ Requires Node 18+.
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `VITE_ASSET_BASE` | `http://amaltasgroup.co.in/nursing/` | Where photos, press clippings and the E-Book PDF load from. They are still hot-linked from the old server, as in the source HTML. |
+| `VITE_ASSET_BASE` | `/media/` | Where photos, press clippings and PDFs load from. They still live on the old server (`http://amaltasgroup.co.in/nursing/`, no HTTPS), so by default they are requested from this site's `/media/` path, which is proxied to it: by `vercel.json` on Vercel and by `vite.config.js` in `npm run dev` / `preview`. |
 | `VITE_BASE` | `/` | Sub-folder the site is deployed under, e.g. `/nursing/`. |
 
 **Before going live:** copy the `images/`, `activities/`, `news/` and `pdf/` folders from the old server into `public/`,
 then set `VITE_ASSET_BASE=/` (or `/nursing/`). Otherwise all photos disappear when the old site is switched off.
-Browsers will also block them as mixed content if the new site runs on HTTPS.
+Until then, hosts without the `/media/` proxy (Apache, IIS) must build with
+`VITE_ASSET_BASE=http://amaltasgroup.co.in/nursing/`, and that only works if the site itself is served over plain HTTP. Browsers block
+HTTP images on an HTTPS page as mixed content.
 
 ## Deploying
 
 `npm run build`, then upload the contents of `dist/`.
 
+- **Vercel:** `vercel.json` handles SPA routing, 301-redirects old `.asp` URLs and proxies `/media/` to the old server.
+  No environment variables needed.
 - **Apache / Hostinger:** `dist/.htaccess` is included. It handles SPA routing and 301-redirects old URLs
   (`about.asp` → `/about`, `photogallery.asp` → `/gallery`, …).
 - **IIS (Windows Server):** `dist/web.config` does the same. It needs the IIS URL Rewrite module.

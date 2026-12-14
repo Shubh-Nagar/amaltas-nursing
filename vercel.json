@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/default.asp", "destination": "/", "permanent": true },
+    { "source": "/photogallery.asp", "destination": "/gallery", "permanent": true },
+    {
+      "source": "/:page(ganesh2026|khelo|ncmsap|aids|nurses_day|ceremony|freshers_party|vande|diwali|cpr|health|ganesh|lamp|envday|hmpv).asp",
+      "destination": "/events",
+      "permanent": true
+    },
+    {
+      "source": "/:page(about|detail_institution|vision-mission|objective|chancellor|chairman_msg|principal_msg|facilities|curricular|clinical|co-curricular|hostel|academic_hospital_facilities|admission|courses|events|news|recognition|antiragging).asp",
+      "destination": "/:page",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    { "source": "/media/:path*", "destination": "http://amaltasgroup.co.in/nursing/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
