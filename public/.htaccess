@@ -1,0 +1,17 @@
+# Apache / Hostinger: serve the React app for every route.
+# If the site lives in a sub-folder (e.g. /nursing/), set RewriteBase to that folder
+# and build with VITE_BASE=/nursing/
+RewriteEngine On
+RewriteBase /
+
+# 301 old ASP page names to the new routes (default.asp -> home)
+RewriteRule ^default\.asp$ / [R=301,L,NC]
+RewriteRule ^photogallery\.asp$ gallery [R=301,L,NC]
+# old event detail pages -> the Events page (write-ups and albums now open from each event card)
+RewriteRule ^(ganesh2026|khelo|ncmsap|aids|nurses_day|ceremony|freshers_party|vande|diwali|cpr|health|ganesh|lamp|envday|hmpv)\.asp$ events [R=301,L,NC]
+RewriteRule ^(about|detail_institution|vision-mission|objective|chancellor|chairman_msg|principal_msg|facilities|curricular|clinical|co-curricular|hostel|academic_hospital_facilities|admission|courses|events|news|recognition|antiragging)\.asp$ $1 [R=301,L,NC]
+
+# SPA fallback
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.html [L]

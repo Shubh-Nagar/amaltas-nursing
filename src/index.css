@@ -1,0 +1,267 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles carried over 1:1 from the original HTML <style> block. */
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+.gold-btn {
+  background: #f6e005;
+  color: #14502e;
+  transition: all 0.25s;
+}
+.gold-btn:hover {
+  background: #fbed5b;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(246, 224, 5, 0.4);
+}
+.green-btn {
+  background: #1f9d4f;
+  color: #fff;
+  transition: all 0.25s;
+}
+.green-btn:hover {
+  background: #3dbe6c;
+  transform: translateY(-2px);
+}
+
+.nav-link {
+  color: #17442a;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: all 0.2s;
+}
+.nav-link:hover {
+  background: #f7f5ec;
+  color: #1f9d4f;
+}
+
+.dropdown {
+  position: relative;
+}
+/* Open state is driven by React (Header.jsx adds .open), so only one menu can be open at a time.
+   The fade/slide runs only when opening; closing is instant so a closing menu never overlaps the next one. */
+.dropdown-menu {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 230px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(20, 80, 46, 0.16);
+  border: 1px solid rgba(20, 80, 46, 0.08);
+  padding: 8px;
+  z-index: 60;
+  margin-top: 6px;
+}
+.dropdown.open .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  transition:
+    opacity 0.2s,
+    transform 0.2s;
+}
+.dropdown.open > .nav-link {
+  background: #f7f5ec;
+  color: #1f9d4f;
+}
+.dropdown-menu a {
+  display: block;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #17442a;
+  text-decoration: none;
+  border-radius: 10px;
+}
+.dropdown-menu a:hover {
+  background: #f7f5ec;
+  color: #1f9d4f;
+}
+
+.marquee {
+  animation: marquee 40s linear infinite;
+  width: max-content;
+}
+.ticker:hover .marquee {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.lift {
+  transition: all 0.3s;
+}
+.lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 40px rgba(20, 80, 46, 0.14);
+}
+
+.img-zoom img {
+  transition: transform 0.5s;
+}
+.img-zoom:hover img {
+  transform: scale(1.06);
+}
+
+.mobile-menu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+.mobile-menu.open {
+  max-height: 700px;
+}
+
+.imgbox {
+  background: linear-gradient(135deg, #1a6b3c, #1f9d4f);
+}
+
+.flink {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.flink:hover {
+  color: #f6e005;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.hide-sb {
+  scrollbar-width: none;
+}
+.hide-sb::-webkit-scrollbar {
+  display: none;
+}
+
+/* ---------- Scroll effects (driven by hooks/useScrollEffects.js) ----------
+   Reveals use the individual `translate` / `scale` properties rather than `transform`, so they never clash with
+   hover effects such as .lift. The hook removes these classes once an element has finished revealing. */
+.rv {
+  opacity: 0;
+  translate: 0 34px;
+  transition:
+    opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+    translate 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+    scale 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.rv[data-rv='left'] {
+  translate: -48px 0;
+}
+.rv[data-rv='right'] {
+  translate: 48px 0;
+}
+.rv[data-rv='zoom'] {
+  translate: 0 18px;
+  scale: 0.92;
+}
+.rv.in {
+  opacity: 1;
+  translate: 0 0;
+  scale: 1;
+}
+
+/* Page banners: staggered entrance for the text, slow zoom on the photo (parallax is set from JS via `translate`) */
+.hero-stagger > * {
+  animation: hero-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.hero-stagger > :nth-child(2) {
+  animation-delay: 0.12s;
+}
+.hero-stagger > :nth-child(3) {
+  animation-delay: 0.24s;
+}
+.hero-stagger > :nth-child(4) {
+  animation-delay: 0.36s;
+}
+.hero-stagger > :nth-child(n + 5) {
+  animation-delay: 0.48s;
+}
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    translate: 0 28px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+.hero-bg {
+  animation: hero-zoom 14s ease-out both;
+  will-change: translate;
+}
+@keyframes hero-zoom {
+  from {
+    scale: 1.15;
+  }
+  to {
+    scale: 1.03;
+  }
+}
+
+/* Reading-progress bar at the top of the window */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #f6e005, #3dbe6c);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: 70;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rv,
+  .rv.in {
+    opacity: 1;
+    translate: none;
+    scale: none;
+    transition: none;
+  }
+  .hero-stagger > *,
+  .hero-bg {
+    animation: none;
+  }
+}

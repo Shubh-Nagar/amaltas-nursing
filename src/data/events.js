@@ -1,0 +1,162 @@
+/**
+ * Events & Activities (newest first). `image` is a path on the image host (see config/site.js).
+ * `year` drives the filter buttons on the Events page.
+ */
+export const EVENTS = [
+  { date: '14 SEP 2026', title: 'श्री गणेश जी का शुभ आगमन', image: 'activities/ganesh2026/1.jpeg', year: '2026' },
+  { date: '14 SEP 2026', title: 'World Suicide Prevention Day', image: 'activities/suicide/1.jpeg', year: '2026' },
+  {
+    date: '05 SEP 2026',
+    title: 'Celebrating the Guiding Hands of Education!',
+    image: 'activities/guide/1.jpeg',
+    year: '2026',
+  },
+  {
+    date: '27 AUG 2026',
+    title: 'अमलतास विश्वविद्यालय में हुआ ‘खेलो इंडिया संवाद’ - प्रधानमंत्री श्री नरेंद्र मोदी ने देशभर के युवाओं से किया संवाद',
+    image: 'activities/khelo/7.jpeg',
+    year: '2026',
+  },
+  {
+    date: '15 AUG 2026',
+    title: 'Independence Day Celebration 2026 | Amaltas University',
+    image: 'activities/independence/4.jpeg',
+    year: '2026',
+  },
+  {
+    date: '07 AUG 2026',
+    title: "अमलतास इंस्टीट्यूट ऑफ नर्सिंग साइंसेस में मनाया गया 'विश्व स्तनपान सप्ताह'",
+    image: 'activities/world/1.jpeg',
+    year: '2026',
+  },
+  { date: '12 MAY 2026', title: 'Nurses Day Celebration', image: 'activities/nurses_day/2.jpeg', year: '2026' },
+  {
+    date: '22 APR 2026',
+    title: 'Grand Lamp Lighting & Oath Taking Ceremony held at Amaltas Institute of Nursing Science, Dewas',
+    image: 'activities/grand/1.jpeg',
+    year: '2026',
+  },
+  { date: '03 APR 2026', title: 'Graduation Ceremony', image: 'activities/ceremony/12.jpeg', year: '2026' },
+  { date: '09 MAR 2026', title: "Women's Day Celebration 2k26", image: 'activities/womensday/1.jpeg', year: '2026' },
+  {
+    date: '25 FEB 2026',
+    title: 'Human Papillomavirus (HPV) Workshop',
+    image: 'activities/hvpworkshop/1.jpeg',
+    year: '2026',
+  },
+  { date: '16 FEB 2026', title: 'Freshers’ Party', image: 'activities/freshers_party/1.jpeg', year: '2026' },
+  {
+    date: '26 JAN 2026',
+    title: 'गणतंत्र दिवस के पावन अवसर पर अमलतास विश्वविद्यालय में भव्य आयोजन',
+    image: 'activities/republic/1.jpeg',
+    year: '2026',
+  },
+  {
+    date: '23 JAN 2026',
+    title: 'अमलतास इंस्टीट्यूट ऑफ नर्सिंग साइंसेज़, देवास में बसंत पंचमी 2026 का उत्सव',
+    image: 'activities/basant/1.jpeg',
+    year: '2026',
+  },
+  {
+    date: '12 & 13 DEC 2025',
+    title: 'अमलतास यूनिवर्सिटी, देवास में आयोजित दो दिवसीय NCMSAP 2025',
+    image: 'activities/ncmsap/15.jpeg',
+    year: '2025',
+  },
+  { date: '01 DEC 2025', title: 'World AIDS Day', image: 'activities/aids/1.jpeg', year: '2025' },
+  { date: '2025', title: 'World Diabetes Day', image: 'activities/diabetes/1.jpeg', year: '2025' },
+  { date: '2025', title: 'Constitution Day', image: 'activities/constitution/1.jpeg', year: '2025' },
+  {
+    date: '2025',
+    title: '“वंदे मातरम्” के 150 वर्ष पूर्ण होने के अवसर पर अमलतास विश्वविद्यालय, देवास में सभी छात्रों द्वारा वंदे मातरम् का सामूहिक गायन',
+    image: 'activities/vande/1.jpeg',
+    year: '2025',
+  },
+  {
+    date: '2025',
+    title: 'CPR जागरूकता सप्ताह में अमलतास इंस्टिट्यूट ऑफ मेडिकल साइंसेज़ में कार्यक्रम का सफल आयोजन',
+    image: 'activities/cprweek/1.jpeg',
+    year: '2025',
+  },
+  { date: '2025', title: 'CPR Awareness Highlights', image: 'activities/cprhigh/1.jpg', year: '2025' },
+  {
+    date: '17 OCT 2025',
+    title: 'अमलतास इंस्टीट्यूट ऑफ नर्सिंग साइंसेज में प्रेम, उल्लास और उमंग के साथ मनाया दीपावली उत्सव',
+    image: 'activities/diwali/1.jpeg',
+    year: '2025',
+  },
+  { date: '16 OCT 2025', title: 'World Arthritis day celebration', image: 'activities/arthritis/7.jpeg', year: '2025' },
+  { date: '15 OCT 2025', title: 'CPR Awareness Week', image: 'activities/cpr/2.jpeg', year: '2025' },
+  {
+    date: '14 OCT 2025',
+    title: 'A powerful day filled with learning, action, and awareness!',
+    image: 'activities/learning/8.jpeg',
+    year: '2025',
+  },
+  {
+    date: '13 OCT 2025',
+    title: 'Training and Awareness Session on “Air Pollution and Health”',
+    image: 'activities/pollution/3.jpeg',
+    year: '2025',
+  },
+  {
+    date: '10 OCT 2025',
+    title: 'विश्व मानसिक स्वास्थ्य दिवस 2025 (World Mental Health Day)',
+    image: 'activities/healthday/1.jpeg',
+    year: '2025',
+  },
+  {
+    date: '06 OCT 2025',
+    title:
+      'Amaltas Group Founder Chairman Mr. Suresh Bhadoria Honored with ‘Captains of Industry 2025’ Award by Chief Minister Dr. Mohan Yadav',
+    image: 'activities/award/2.jpeg',
+    year: '2025',
+  },
+  {
+    date: '23 AUG 2025',
+    title: 'Eco-Friendly Ganesh Idol Making Workshop',
+    image: 'activities/ganesh/1.jpg',
+    year: '2025',
+  },
+  { date: '15 AUG 2025', title: 'Celebration of 15th August, 2025', image: 'activities/15aug/1.jpg', year: '2025' },
+  { date: '01-08 AUG 2025', title: 'Celebration of breastfeeding week', image: 'activities/feed/1.jpg', year: '2025' },
+  { date: '24 JUL 2025', title: 'Lamp lighting & Oath Ceremony', image: 'activities/lamp/1.jpg', year: '2025' },
+  {
+    date: '26 JUN 2025',
+    title: 'पियर लीडर्स का प्रशिक्षण और अध्ययन भ्रमण कार्यक्रम',
+    image: 'activities/leaders/1.jpg',
+    year: '2025',
+  },
+  {
+    date: '21 JUN 2025',
+    title: 'अमलतास विश्वविद्यालय के सभी कॉलेजों ने मिलकर अंतरराष्ट्रीय योग दिवस मनाया',
+    image: 'activities/yoga/1.jpg',
+    year: '2025',
+  },
+  {
+    date: '05 JUN 2025',
+    title: 'World Environment day at Amaltas Institute of Nursing Sciences',
+    image: 'activities/env/1.jpg',
+    year: '2025',
+  },
+  { date: '31 MAY 2025', title: 'WORLD TOBACCO DAY(2025)', image: 'activities/tobacco/1.jpg', year: '2025' },
+  {
+    date: '18 MAY 2025',
+    title: 'पद्मश्री डॉ. रणदीप गुलेरिया का अमलतास विश्वविद्यालय आगमन',
+    image: 'activities/guleriya/1.jpg',
+    year: '2025',
+  },
+  { date: '12 MAY 2025', title: 'International Nurses Day', image: 'activities/nurses/1.jpg', year: '2025' },
+  {
+    date: '12 APR 2025',
+    title: 'अमलतास नर्सिंग कॉलेज द्वारा राष्ट्रीय सुरक्षित मातृत्व दिवस पर नुक्कड़ नाटक का आयोजन',
+    image: 'activities/natak/1.jpg',
+    year: '2025',
+  },
+  { date: '08 FEB 2025', title: 'अमलतास विश्वविद्यालय में HMPV कार्यशाला', image: 'activities/hmpv/1.jpg', year: '2025' },
+  { date: '2019', title: 'Independence Day', image: 'images/1.jpg', year: '2019' },
+  { date: '2019', title: 'Lamp Lighting Ceremony', image: 'images/37.jpg', year: '2019' },
+  { date: '2019', title: 'Oath Taking Ceremony', image: 'images/3.jpg', year: '2019' },
+];
+
+export const EVENT_FILTERS = ['All', '2026', '2025', '2019'];
