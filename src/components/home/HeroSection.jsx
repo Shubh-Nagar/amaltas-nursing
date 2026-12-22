@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import heroImage from '../../assets/hero-campus.jpg';
+import heroImage from '../../assets/hero-hospital.jpeg';
 
 export default function HeroSection() {
   return (
@@ -7,9 +7,9 @@ export default function HeroSection() {
       <div className="absolute inset-0">
         <img
           src={heroImage}
-          alt="Amaltas campus building"
+          alt="Amaltas Nursing College and Amaltas Hospital building"
           data-parallax
-          className="hero-bg w-full h-full object-cover object-center"
+          className="hero-bg w-full h-full object-cover object-[center_30%]"
           fetchpriority="high"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-forest-900/90 via-forest-900/60 to-forest-900/10" />
