@@ -70,7 +70,7 @@ export default function DetailInstitutionPage() {
             meetings & other activities.
           </p>
           <p>
-            The best part of our nursing sciences is that we have a 1200 bedded Amaltas Hospital functioning where the
+            The best part of our nursing sciences is that we have a 1500+ bedded Amaltas Hospital functioning where the
             MBBS UG and PG programs are also conducted. This helps our students clear their doubts with experts of the
             Senior Medical college and Nursing college while working in various departments of the hospital during their
             clinical experience.

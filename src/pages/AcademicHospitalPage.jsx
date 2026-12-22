@@ -7,7 +7,8 @@ import { asset } from '../config/site';
 import {
   CASUALTY_BEDS,
   HOSPITAL_PHOTOS,
-  ICU_BEDS,
+  ICU_TOTAL_BEDS,
+  ICU_UNITS,
   OPD_FACILITIES,
   OT_COMPLEX,
   WARD_FACILITIES,
@@ -88,12 +89,12 @@ export default function AcademicHospitalPage() {
         <div className="max-w-7xl mx-auto px-4">
           <div id="hospital"></div>
           <SectionHeading
-            title="650+ Bed Teaching Hospital"
+            title="1500+ Bed Teaching Hospital"
             subtitle="World-class medical care and excellent clinical exposure for nursing students"
           />
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
             <div className="bg-forest rounded-3xl p-7 text-center">
-              <div className="font-display text-5xl font-extrabold text-gold">650+</div>
+              <div className="font-display text-5xl font-extrabold text-gold">1500+</div>
               <div className="text-sm mt-2 text-white/70">Total Beds</div>
             </div>
             <div className="bg-white border border-forest/8 shadow-sm rounded-3xl p-7 text-center">
@@ -101,7 +102,7 @@ export default function AcademicHospitalPage() {
               <div className="text-sm mt-2 text-slate">Modular OTs</div>
             </div>
             <div className="bg-white border border-forest/8 shadow-sm rounded-3xl p-7 text-center">
-              <div className="font-display text-5xl font-extrabold text-forest">20</div>
+              <div className="font-display text-5xl font-extrabold text-forest">{ICU_TOTAL_BEDS}</div>
               <div className="text-sm mt-2 text-slate">ICU Beds</div>
             </div>
             <div className="bg-gold rounded-3xl p-7 text-center">
@@ -110,7 +111,7 @@ export default function AcademicHospitalPage() {
             </div>
           </div>
           <p className="max-w-4xl mx-auto text-center text-slate leading-relaxed mb-12">
-            Amaltas Institute of Medical Sciences, owned by Amaltas Educational Welfare Society, is a 650 bedded
+            Amaltas Institute of Medical Sciences, owned by Amaltas Educational Welfare Society, is a 1500+ bedded
             functional hospital having OPD/IPD and casualty services providing world class medical, health care and
             investigation facilities.
           </p>
@@ -159,9 +160,19 @@ export default function AcademicHospitalPage() {
             <div>
               <h3 className="font-display text-2xl font-bold text-forest mb-4">Intensive Care Unit</h3>
               <p className="text-slate leading-relaxed mb-4">
-                The hospital has a total of 20 intensive care beds which are distributed in various departments.
+                The hospital has a total of {ICU_TOTAL_BEDS} intensive care beds which are distributed in various
+                departments:
               </p>
-              <DataTable head={['Unit', 'No. of Beds']} rows={ICU_BEDS} />
+              <div className="flex flex-wrap gap-2">
+                {ICU_UNITS.map((unit) => (
+                  <span
+                    key={unit}
+                    className="px-4 py-2 rounded-full bg-white border border-forest/10 text-sm font-medium text-forest"
+                  >
+                    {unit}
+                  </span>
+                ))}
+              </div>
               <p className="text-slate leading-relaxed mt-4">
                 All the intensive care beds are fully equipped with multipara monitors, central oxygen / suction / air
                 arrangement and critical care equipment like ventilators, defibrillators, blood gas analyzer, ECG

@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 
 const STATS = [
   { value: '2016', label: 'Established' },
-  { value: '650+', label: 'Bed Teaching Hospital' },
+  { value: '1500+', label: 'Bed Teaching Hospital' },
   { value: '5', label: 'Nursing Programmes' },
   { value: '24×7', label: 'Clinical Exposure' },
 ];

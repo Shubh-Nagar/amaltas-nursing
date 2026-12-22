@@ -17,7 +17,7 @@ export default function ClinicalPage() {
             <h2 className="font-display text-2xl font-bold mb-4">Parent Hospital</h2>
             <p className="text-white/85 leading-relaxed">
               Amaltas Institute of Nursing Sciences is having Amaltas Hospital as its parent hospital, which is a{' '}
-              <strong>1530 bedded</strong> super specialty hospital with advanced robotic technology available in
+              <strong>1500+ bedded</strong> super specialty hospital with advanced robotic technology available in
               various modular operation theaters. There are dedicated units for advanced treatments such as
               cardiovascular surgery, cancer care, neurosurgery, and organ transplants. High-end diagnostic tools like
               MRI machines, CT scanners, robotic surgical systems, and other cutting-edge technologies for precise

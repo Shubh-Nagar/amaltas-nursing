@@ -36,4 +36,4 @@ export const SOCIAL = [
 export const ADMISSION_PORTAL = 'https://dme.mponline.gov.in';
 
 export const TICKER_TEXT =
-  'Admission started for 2026-27  |  In BSc Nursing appearing PNST examination for BSc Nursing  |  Form date:9th June 2026 to 23rd June 2026  |  GNM Post basic BSc and MSc Direct Admission Started  |  Contact Us immediately for Admissions';
+  'Admission started for 2027-28  |  In BSc Nursing appearing PNST examination for BSc Nursing  |  Form date:9th June 2026 to 23rd June 2026  |  GNM Post basic BSc and MSc Direct Admission Started  |  Contact Us immediately for Admissions';

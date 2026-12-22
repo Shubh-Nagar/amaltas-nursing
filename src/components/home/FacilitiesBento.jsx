@@ -76,7 +76,7 @@ export default function FacilitiesBento() {
               🏥
             </div>
             <div>
-              <div className="font-display text-3xl font-bold">650+ Beds</div>
+              <div className="font-display text-3xl font-bold">1500+ Beds</div>
               <div className="text-white/80 text-sm">Own teaching hospital →</div>
             </div>
           </Link>

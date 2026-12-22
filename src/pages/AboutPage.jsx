@@ -2,6 +2,17 @@ import PageHero from '../components/ui/PageHero';
 import ApprovalsSection from '../components/ui/ApprovalsSection';
 import { usePageTitle } from '../hooks/usePageTitle';
 
+/** Executive committee of Amaltas Educational Welfare Society (term 15/09/2024 – 15/09/2027). */
+const EXECUTIVE_COMMITTEE = [
+  ['Shri Mayankraj Singh Bhadoria', 'President'],
+  ['Shri Devendra Dubey', 'Vice-President'],
+  ['Shri Dhirendra Singh Bhadoria', 'Secretary'],
+  ['Shri Kuldeep Singh Sengar', 'Joint Secretary'],
+  ['Shri Akhilesh Pal', 'Treasurer'],
+  ['Shri Dwarkanath Mishra', 'Member'],
+  ['Shri Manoj Singh', 'Member'],
+];
+
 export default function AboutPage() {
   usePageTitle('About the Society');
   return (
@@ -41,38 +52,19 @@ export default function AboutPage() {
                 businessmen and other professionals of the highest caliber. They aim to implement objectives of the
                 Society.
               </p>
-              <div className="text-gold text-xs font-bold tracking-wider uppercase mb-1">
-                Executive Committee Members
+              <div className="flex flex-wrap items-baseline justify-between gap-x-3 mb-1">
+                <span className="text-gold text-xs font-bold tracking-wider uppercase">
+                  Executive Committee Members
+                </span>
+                <span className="text-white/60 text-xs">Term: 15 Sep 2024 – 15 Sep 2027</span>
               </div>
               <div className="text-sm divide-y divide-white/10 border-y border-white/10">
-                <div className="flex justify-between gap-3 py-3.5">
-                  <span>Mr. Mayankraj Singh Bhadoria</span>
-                  <span className="text-gold font-medium text-right">President</span>
-                </div>
-                <div className="flex justify-between gap-3 py-3.5">
-                  <span>Shri Devendra Dubey</span>
-                  <span className="text-gold font-medium text-right">Vice-President</span>
-                </div>
-                <div className="flex justify-between gap-3 py-3.5">
-                  <span>Mr. Sunil Sengar</span>
-                  <span className="text-gold font-medium text-right">Secretary</span>
-                </div>
-                <div className="flex justify-between gap-3 py-3.5">
-                  <span>Shri Kuldeep Singh Senger</span>
-                  <span className="text-gold font-medium text-right">Joint Secretary</span>
-                </div>
-                <div className="flex justify-between gap-3 py-3.5">
-                  <span>Shri Ahkilesh Pal</span>
-                  <span className="text-gold font-medium text-right">Treasurer</span>
-                </div>
-                <div className="flex justify-between gap-3 py-3.5">
-                  <span>Shri Dwarkanath Mishra</span>
-                  <span className="text-gold font-medium text-right">Member</span>
-                </div>
-                <div className="flex justify-between gap-3 py-3.5">
-                  <span>Shri Manoj Singh</span>
-                  <span className="text-gold font-medium text-right">Member</span>
-                </div>
+                {EXECUTIVE_COMMITTEE.map(([name, post]) => (
+                  <div key={name} className="flex justify-between gap-3 py-3.5">
+                    <span>{name}</span>
+                    <span className="text-gold font-medium text-right">{post}</span>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

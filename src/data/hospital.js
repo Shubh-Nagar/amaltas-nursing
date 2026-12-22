@@ -64,12 +64,10 @@ export const CASUALTY_BEDS = [
   ['Minor Operation Theatre', '01'],
 ];
 
-export const ICU_BEDS = [
-  ['Coronary care unit (ICCU)', '05'],
-  ['Medical ICU', '05'],
-  ['Surgical ICU', '05'],
-  ['P.I.C.U. & N.I.C.U.', '05'],
-];
+export const ICU_TOTAL_BEDS = 125;
+
+// Intensive care units; the per-unit bed split for the 125 beds is not yet known
+export const ICU_UNITS = ['Coronary care unit (ICCU)', 'Medical ICU', 'Surgical ICU', 'P.I.C.U. & N.I.C.U.'];
 
 export const OT_COMPLEX = [
   ['Surgery OT & ENT', '05'],

@@ -1,6 +1,23 @@
 import PageHero from '../components/ui/PageHero';
 import { usePageTitle } from '../hooks/usePageTitle';
 
+// Anti-ragging awareness banners, bundled in public/images/antiragging (from amaltasmedicalcollege.in/antiragging-measures)
+const BANNER_DIR = `${import.meta.env.BASE_URL}images/antiragging/`;
+const POSTERS = [
+  {
+    file: 'poster1.jpeg',
+    alt: 'No Ragging poster: Ragging is not a joke, it is a crime. We believe in Article 21, protection of life and personal liberty.',
+  },
+  {
+    file: 'poster2.jpeg',
+    alt: 'Say No To Ragging poster: Remember, ragging is not a tradition, it is a crime. Say no to ragging and stand up against it.',
+  },
+  {
+    file: 'poster3.jpeg',
+    alt: 'Join Hands with us to Prevent Ragging poster: Empower minds, not ragging. Empathy, not humiliation.',
+  },
+];
+
 export default function AntiRaggingPage() {
   usePageTitle('Anti-Ragging Measures');
   return (
@@ -87,6 +104,41 @@ export default function AntiRaggingPage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+      <section className="py-16 bg-ivory-paper">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="text-center mb-10">
+            <h2 className="font-display text-3xl lg:text-4xl font-bold text-forest">Say No to Ragging</h2>
+            <div className="w-16 h-1 bg-gold rounded mx-auto mt-4" />
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {POSTERS.map((p) => (
+              <a
+                key={p.file}
+                href={BANNER_DIR + p.file}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="lift img-zoom block rounded-3xl overflow-hidden bg-white border border-forest/10 shadow-sm"
+              >
+                <img src={BANNER_DIR + p.file} alt={p.alt} loading="lazy" className="w-full h-auto block" />
+              </a>
+            ))}
+          </div>
+          <figure className="mt-10 max-w-3xl mx-auto bg-forest text-white rounded-3xl overflow-hidden shadow-sm sm:flex items-center">
+            <img
+              src={BANNER_DIR + 'campus-sign.jpg'}
+              alt="Campus sign: Ragging in any form is punishable. Join hands to make your campus ragging free."
+              loading="lazy"
+              className="w-full sm:w-1/2 h-auto block"
+            />
+            <figcaption className="p-6 sm:p-8 font-display text-xl font-bold leading-snug">
+              Ragging in any form is punishable.
+              <span className="block text-gold text-base font-sans font-semibold mt-2">
+                Join hands to make your campus ragging free.
+              </span>
+            </figcaption>
+          </figure>
         </div>
       </section>
     </>

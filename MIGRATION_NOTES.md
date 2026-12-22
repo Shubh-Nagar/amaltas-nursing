@@ -11,7 +11,7 @@
 > Old event-page URLs (`ganesh2026.asp` …) now 301-redirect to `/events`.
 >
 > Still open: the conflicting facts in section 3 (the Details of Institution text keeps the old site's
-> "B.Sc. 105 seats" and "1200 bedded" wording, which differs from figures elsewhere), and the old
+> "B.Sc. 105 seats" wording, which differs from the 150 seats elsewhere; hospital beds are now 1500+ everywhere), and the old
 > "Constitution Day Report.pdf", which is a dead link (404) on the old site and so was left out.
 
 Compared on 9 Dec 2026: every page of **http://amaltasgroup.co.in/nursing/** (36 `.asp` pages, crawled in full)
@@ -62,7 +62,7 @@ Curricular Zone, Co-Curricular Zone, Recognition and Anti-Ragging are complete.
 
 | Item | Values found |
 |---|---|
-| **Teaching hospital beds** | HTML: **650+** (stats strip, home tile, approvals card). Old site: **650** (Academic & Hospital page), **1200** (Details of Institution), **1530** (Clinical Zone, also in the HTML's Clinical page). |
+| ~~**Teaching hospital beds**~~ **Resolved (22 Dec 2026): all hospital totals now read 1500+.** | HTML: **650+** (stats strip, home tile, approvals card). Old site: **650** (Academic & Hospital page), **1200** (Details of Institution), **1530** (Clinical Zone, also in the HTML's Clinical page). |
 | **B.Sc Nursing seats** | **150** (Courses page, HTML) vs **105** (old Details of Institution). |
 | Founder's name | "Shri/Shree Suresh Singh Bhadoriya" vs "Mr. Suresh Bhadoria" (event title). |
 | Event dates (old site's own list vs its detail pages) | Ganesh Sthapana: 14 Sep 2026 in list, 27 Aug 2026 on page. World Tobacco Day: 31 May 2025 vs 15 Aug 2025. Breastfeeding Week: 07 vs 08 Aug 2026. The HTML copies the list dates. |

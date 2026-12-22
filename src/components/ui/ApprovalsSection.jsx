@@ -4,7 +4,7 @@ const APPROVALS = [
   { title: 'INC Approved', body: 'Indian Nursing Council', accent: 'border-l-forest-600' },
   { title: 'MPNRC', body: 'M.P. Nurses Registration', accent: 'border-l-gold' },
   { title: 'UGC Recognized', body: 'Amaltas University', accent: 'border-l-gold' },
-  { title: '650+ Beds', body: 'Teaching Hospital', accent: 'border-l-forest-600' },
+  { title: '1500+ Beds', body: 'Teaching Hospital', accent: 'border-l-forest-600' },
 ];
 
 /** "Approvals & Recognition" strip shared by the About and Details of Institution pages. */
